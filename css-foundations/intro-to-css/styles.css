@@ -1,13 +1,9 @@
-/* part 3 : classes and ids selectors */
+/* part 5 : descendant combinator */
 
-.alert-text {
-    color: red;
+.ancestor .contents {
+    background-color: yellow;
+    color: black;
 }
 
-#title {
-    background-color: red;
-}
 
-.severe-alert{
-    font-weight: bold;
-}
+
