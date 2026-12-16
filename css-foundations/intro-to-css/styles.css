@@ -1,8 +1,31 @@
-/* part 5 : descendant combinator */
+/* Part 6: color, background-color and typography */
 
-.ancestor .contents {
-    background-color: yellow;
-    color: black;
+.keyword-text {
+    color: crimson;
+    background-color: lightyellow;
+}
+
+.hex-text {
+    color: #1100ff;
+
+}
+
+.rgb-text {
+    color: rgb(100, 0, 127);
+}
+
+.hsl-text{
+    color: hsl(15,82%,56%);
+}
+.alpha-text{
+    color: rgba(100, 0, 127, 0.5);
+}
+
+.fancy {
+  font-family: "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
 }
 
 
