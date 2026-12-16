@@ -1,7 +1,13 @@
-p{
-    color: blue;
+/* part 3 : classes and ids selectors */
+
+.alert-text {
+    color: red;
 }
 
-div{
-    background-color: lightgray;
+#title {
+    background-color: red;
+}
+
+.severe-alert{
+    font-weight: bold;
 }
