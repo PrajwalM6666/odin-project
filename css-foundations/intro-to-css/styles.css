@@ -1,24 +1,83 @@
-/* Part 6: color, background-color and typography */
+/* ==========================================
+   Intro to CSS: practice file
+   ========================================== */
 
+/* Part 1: external CSS
+   This file is linked from index.html with:
+   <link rel="stylesheet" href="styles.css"> */
+
+/* Part 2: universal and type selectors */
+* {
+  color: purple;
+}
+
+div {
+  color: white;
+  background-color: black;
+}
+
+/* Part 3: class and ID selectors */
+.alert-text {
+  color: red;
+}
+
+#title {
+  background-color: red;
+}
+
+.severe-alert {
+  font-weight: bold;
+}
+
+/* Part 4: grouping and chaining selectors */
+.read,
+.unread {
+  color: white;
+  background-color: black;
+}
+
+.read {
+  font-style: italic;
+}
+
+.unread {
+  font-weight: bold;
+}
+
+.subsection.header {
+  color: red;
+}
+
+.subsection#preview {
+  color: blue;
+}
+
+/* Part 5: descendant combinator */
+.ancestor .contents {
+  background-color: yellow;
+  color: black;
+}
+
+/* Part 6: color, background-color and typography */
 .keyword-text {
-    color: crimson;
-    background-color: lightyellow;
+  color: crimson;
+  background-color: lightyellow;
 }
 
 .hex-text {
-    color: #1100ff;
-
+  color: #1100ff;
 }
 
 .rgb-text {
-    color: rgb(100, 0, 127);
+  color: rgb(100, 0, 127);
 }
 
-.hsl-text{
-    color: hsl(15,82%,56%);
+.hsl-text {
+  color: hsl(15, 82%, 56%);
 }
-.alpha-text{
-    color: rgba(100, 0, 127, 0.5);
+
+.alpha-text {
+  color: rgba(100, 0, 127, 0.5);
 }
 
 .fancy {
@@ -28,5 +87,9 @@
   text-align: center;
 }
 
+/* Part 7: images height and width */
 
-
+img{
+  width:300px;
+  height:auto;
+}
