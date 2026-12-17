@@ -1,0 +1,6 @@
+/* Add CSS Styling */
+.first,
+.second{
+    font-size: 28px;
+    font-family: helvetic, "times new roman", sans-serif;
+}
