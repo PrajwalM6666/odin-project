@@ -1,0 +1,19 @@
+/* part1 - origin and specificity */
+
+/* Origin: the browser makes h1 black by default. Our rule wins. */
+h1{
+    color: green;
+}
+/* Example 1: two classes beat one class */
+.subsection{
+    color: blue;
+}
+
+.main .list{
+    color: red;
+}
+
+/* Example 2: an ID beats any number of classes */
+#subsection{
+    color: blue;
+}
