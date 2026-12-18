@@ -47,3 +47,12 @@ h1 {
 .warning{
   color: yellow;
 }
+/*Inheritance means certain CSS properties are passed from a parent 
+element to its child elements when the child has no value of its own.*/
+
+#parent{
+  color: red;
+}
+.has-own-color{
+  color: blue;
+}
