@@ -17,3 +17,33 @@ h1{
 #subsection{
     color: blue;
 }
+
+#subsection {
+  background-color: yellow;
+  color: blue;
+}
+
+.main #subsection {
+  color: red;
+}
+
+/* A type selector beats the universal selector.*/
+* {
+  color: red;
+}
+
+h1 {
+  color: blue;
+}
+/* Rule Order:
+   When multiple conflicting CSS rules have equal specificity,
+   the last rule defined takes precedence.
+*/
+
+.alert{
+  color: red;
+}
+
+.warning{
+  color: yellow;
+}
